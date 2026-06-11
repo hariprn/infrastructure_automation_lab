@@ -575,7 +575,6 @@ screenshots/
 ```
 
 
-```markdown
 ![Terraform Apply](screenshots/terraform-apply1.png)
 ![Terraform Apply](screenshots/terraform-apply2.png)
 ![Terraform Apply](screenshots/terraform-apply3.png)
@@ -595,7 +594,6 @@ screenshots/
 ![MongoDB Data](screenshots/mongodb-status.png)
 ![MongoDB Data](screenshots/mongodb-user-create.png)
 ![MongoDB Data](screenshots/mongodb-data.png)
-```
 
 ---
 
