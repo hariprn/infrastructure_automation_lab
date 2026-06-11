@@ -1,0 +1,11 @@
+---
+mongo_database: travelmemory
+
+# Replace placeholder values before deployment
+mongo_username: <mongodb_username>
+
+mongo_password: <mongodb_password>
+
+mongo_port: 27017
+
+travelmemory_repo: "https://github.com/UnpredictablePrashant/TravelMemory.git"
